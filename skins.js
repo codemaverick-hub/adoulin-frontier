@@ -12,7 +12,7 @@ window.SKINS = {
   default: { name: "Arciela", era: "present" },
   ingrid: {
     name: "Ingrid", era: "present", aliases: ["alt"],
-    still: "art/ingrid-study.jpg",
+    still: "art/ingrid-study-v2.jpg",
     clips: [],
     fx: {
       match: /ingrid-study/i,
@@ -24,6 +24,49 @@ window.SKINS = {
           { t: "glow",  x: .940, y: .770, s: .9, a: .55 },  // candle glow
           { t: "glow",  x: .538, y: .200, s: .9, a: .55 },  // wall lantern
           { t: "glow",  x: .936, y: .055, s: .5, a: .3 },   // moon
+        ],
+        rain: [],
+      },
+      settings: { dust: 28, embers: 14, snow: 0 },
+      metal: { settings: { dust: 32, embers: 30 }, glow: 1.2 },
+    },
+  },
+  margret: {
+    name: "Margret", era: "present",
+    still: "art/margret-study.jpg",
+    clips: [],
+    fx: {
+      match: /margret-study/i,
+      aspect: 1671 / 941,
+      fx: {
+        emit: [
+          { t: "steam", x: .335, y: .430, s: .6, a: .6 },   // mug (thin wisp on top of the art steam)
+          { t: "flame", x: .940, y: .790, s: .5, a: .6 },   // candle in the glass holder
+          { t: "glow",  x: .940, y: .795, s: .9, a: .55 },  // candle glow
+          { t: "glow",  x: .557, y: .170, s: .9, a: .55 },  // wall lantern
+          { t: "glow",  x: .936, y: .034, s: .5, a: .3 },   // moon
+        ],
+        rain: [],
+      },
+      settings: { dust: 28, embers: 14, snow: 0 },
+      metal: { settings: { dust: 32, embers: 30 }, glow: 1.2 },
+    },
+  },
+  amchuchu: {
+    name: "Amchuchu", era: "present",
+    still: "art/amchuchu-study.jpg",
+    clips: [],
+    fx: {
+      match: /amchuchu-study/i,
+      aspect: 1672 / 941,
+      fx: {
+        emit: [
+          { t: "steam", x: .318, y: .500, s: .6, a: .6 },   // mug (thin wisp on top of the art steam)
+          { t: "flame", x: .940, y: .790, s: .5, a: .6 },   // candle in the glass holder
+          { t: "glow",  x: .940, y: .795, s: .9, a: .55 },  // candle glow
+          { t: "glow",  x: .540, y: .170, s: .9, a: .55 },  // wall lantern
+          { t: "glow",  x: .680, y: .840, s: .5, a: .5 },   // rune stones
+          { t: "glow",  x: .936, y: .034, s: .5, a: .3 },   // moon
         ],
         rain: [],
       },
